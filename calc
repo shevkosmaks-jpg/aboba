@@ -1,0 +1,23 @@
+num = int(input("введи число"))
+num2 = int(input("введи число"))
+operator = (input("введи знак"))
+if operator == "+":
+    s = num + num2
+    print(s)
+elif operator == "-":
+    s = num - num2
+    print(s)
+elif operator == "*":
+    s = num * num2
+    print(s)
+elif operator == "/":
+    s = num / num2
+    print(s)
+elif operator == "/":
+    if num2 == 0:
+       print ("на ноль делить нельзя")
+    else:
+        s = num / num2
+        print(s)
+else:
+    print("error")
